@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sahulat - Home Services</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+     
+    <!-- Navigation Bar -->
+
+    <div class="navbar">
+
+        <p class="logo">Sahulat - Home Services</p>
+
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#providers">Providers</a>
+            <a href="#booking">Booking</a>
+            <a href="#mybookings">My Bookings</a>
+        </div>
+
+    </div>
+
+
+    <!-- 1. Landing Page -->
+
+    <div class="home" id="home">
+
+        <div class="home-text">
+
+            <h1 class="green-text">WELCOME TO SAHULAT</h1>
+
+            <h1>Find Trusted Home Services Near You</h1>
+
+            <p>
+                Book trusted professionals for cleaning,
+                plumbing, electrical work and other home services.
+            </p>
+
+            <a href="#services" class="button">Explore Services</a>
+
+        </div>
+
+        <div class="home-image">
+
+            <img src="imgae/Home services.jpg"
+                 alt="Home cleaning service">
+
+        </div>
+
+    </div>
+
+
+    <!-- Our Services -->
+
+    <div class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <p class="description">
+            Choose the best service for your home.
+        </p>
+
+        <div class="service-boxes">
+
+            <div class="box">
+
+                <img src="imgae/Home Cleaning.jpg"
+                     alt="Home cleaning">
+
+                <h3>Home Cleaning</h3>
+
+                <p>Professional cleaning for your home.</p>
+
+                <a href="#providers">View Providers</a>
+
+            </div>
+
+
+            <div class="box">
+
+                <img src="imgae/Plumbing.jpg"
+                     alt="Plumbing service">
+
+                <h3>Plumbing</h3>
+
+                <p>Help with pipes and water problems.</p>
+
+                <a href="#providers">View Providers</a>
+
+            </div>
+
+
+            <div class="box">
+
+                <img src="imgae/Electrical Work.jpg"
+                     alt="Electrical service">
+
+                <h3>Electrical Work</h3>
+
+                <p>Professional electrical services.</p>
+
+                <a href="#providers">View Providers</a>
+
+            </div>
+
+
+            <div class="box">
+
+                <img src="imgae/Painting.jpg"
+                     alt="Painting service">
+
+                <h3>Painting</h3>
+
+                <p>Give your home a fresh new look.</p>
+
+                <a href="#providers">View Providers</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 2. Provider Listing -->
+
+    <div class="providers" id="providers">
+
+        <h2>Our Service Providers</h2>
+
+        <p class="description">
+            Find a professional for your work.
+        </p>
+
+        <div class="search">
+
+            <input type="text" placeholder="Search service or provider">
+
+            <button>Search</button>
+
+        </div>
+
+
+        <div class="provider-boxes">
+
+            <div class="provider">
+
+                <img src="imgae/Ahmed Khan.jpg"
+                     alt="Provider Ahmed">
+
+                <h3>Ahmed Khan</h3>
+
+                <p>Home Cleaning</p>
+
+                <p>Rating: 4.8 / 5</p>
+
+                <p>Price: Rs. 1500</p>
+
+                <a href="#profile" class="button">View Profile</a>
+
+            </div>
+
+
+            <div class="provider">
+
+                <img src="imgae/Ali Raza.jpg"
+                     alt="Provider Ali">
+
+                <h3>Ali Raza</h3>
+
+                <p>Plumbing</p>
+
+                <p>Rating: 4.7 / 5</p>
+
+                <p>Price: Rs. 2000</p>
+
+                <a href="#profile" class="button">View Profile</a>
+
+            </div>
+
+
+            <div class="provider">
+
+                <img src="imgae/Usman Ahmed.jpg"
+                     alt="Provider Usman">
+
+                <h3>Usman Ahmed</h3>
+
+                <p>Electrical Work</p>
+
+                <p>Rating: 4.9 / 5</p>
+
+                <p>Price: Rs. 1800</p>
+
+                <a href="#profile" class="button">View Profile</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 3. Provider Profile -->
+
+    <div class="profile" id="profile">
+
+        <h2>Provider Profile</h2>
+
+        <div class="profile-box">
+
+            <img src="imgae/Ahmed Khan.jpg"
+                 alt="Ahmed Khan profile">
+
+            <div class="profile-text">
+
+                <h2>Ahmed Khan</h2>
+
+                <p>Home Cleaning Professional</p>
+
+                <p>Experience: 5 Years</p>
+
+                <p>Rating: 4.8 / 5</p>
+
+                <p>Price: Rs. 1500 per visit</p>
+
+                <p>Location: Karachi, Pakistan</p>
+
+                <a href="#booking" class="button">Book This Provider</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 4. Booking Form -->
+
+    <div class="booking" id="booking">
+
+        <h2>Book a Service</h2>
+
+        <p class="description">
+            Fill in your details to book a service.
+        </p>
+
+        <form>
+
+            <label>Your Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Select Service</label>
+
+            <select>
+                <option>Home Cleaning</option>
+                <option>Plumbing</option>
+                <option>Electrical Work</option>
+                <option>Painting</option>
+            </select>
+
+            <label>Booking Date</label>
+            <input type="date" required>
+
+            <label>Booking Time</label>
+            <input type="time">
+
+            <label>Home Address</label>
+            <textarea rows="4" placeholder="Enter your address"></textarea>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- 5. My Bookings -->
+
+    <div class="mybookings" id="mybookings">
+
+        <h2>My Bookings</h2>
+
+        <p class="description">
+            Check your booking details and status.
+        </p>
+
+        <div class="booking-boxes">
+
+            <div class="booking-card">
+
+                <h3>Home Cleaning</h3>
+
+                <p>Provider: Ahmed Khan</p>
+
+                <p>Date: 10 December 2026</p>
+
+                <p>Status: Pending</p>
+
+            </div>
+
+
+            <div class="booking-card">
+
+                <h3>Plumbing</h3>
+
+                <p>Provider: Ali Raza</p>
+
+                <p>Date: 12 December 2026</p>
+
+                <p>Status: Confirmed</p>
+
+            </div>
+
+
+            <div class="booking-card">
+
+                <h3>Electrical Work</h3>
+
+                <p>Provider: Usman Ahmed</p>
+
+                <p>Date: 5 December 2026</p>
+
+                <p>Status: Completed</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        <h2>Sahulat.</h2>
+
+        <p>Your trusted home services partner.</p>
+
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+
+    </div>
+
+</body>
+
+</html>
